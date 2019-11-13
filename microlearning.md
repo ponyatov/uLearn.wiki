@@ -11,4 +11,5 @@ o course. It can use embedded video (not the case for mobile networking), but th
 ### Advantages
 
 * **learning time** It is much easier to spend a few boring time for learning than reading anecdotes and blogs not tightly linked with your job and interests. You don't need to find a long period for lesson passing, you can take a few learning chunks in a dinner.
-* 
+* **fast result** With a well-designed course, you can take advantage of every tiny bit of studying right after its passing.
+* **engagement** With fast taken results and network service platform works like a social network a course follower will be much more involved in the learning process.
