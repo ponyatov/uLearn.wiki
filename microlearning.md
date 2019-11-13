@@ -6,7 +6,7 @@ Microlearning, in that case, can work in small free time like public transport u
 
 ### Microlearning is not MOOC
 
-o course. It can use embedded video (not the case for mobile networking), but the lesson must include variative materials: instructions, samples, quizzes, and training task which can be checked automatically or via cross-checking by your mates takes the same learning path. Learn curses making need more effort to be made comparing to classical lections: it is not proper to split long lection into 10-25 minute parts, as every chunk should be self-solid. Chunk content must be multi-media: it must include different types of learning materials: presentation, quizzes, games, online discussion,  etc. 
+Microlearning is not MOOC. It can use embedded video (not the case for mobile networking), but the lesson must include variative materials: instructions, samples, quizzes, and training task which can be checked automatically or via cross-checking by your mates takes the same learning path. Learn curses making need more effort to be made comparing to classical lections: it is not proper to split long lection into 10-25 minute parts, as every chunk should be self-solid. Chunk content must be multi-media: it must include different types of learning materials: presentation, quizzes, games, online discussion,  etc. 
 
 ### Advantages
 
