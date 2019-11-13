@@ -1,0 +1,3 @@
+# Microlearning
+
+Microlearning has become an unconditional trend in distance education. Everything is quite simple. There is a huge amount of information we mast adsorb every day especially if we are working in software/hardware engineering or science, but there is little time/desire to learn, and there are so many factors around that prevent us from sitting down for study. In the classical approach teachers, mentors, and HRs have to do everything to drag us into the learning process. For self-studying, we ourselves must spend a huge amount of desire and effort to find time for MOOCs, exercise sites, and reading books to our skills workout.
