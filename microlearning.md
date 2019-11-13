@@ -1,3 +1,9 @@
 # Microlearning
 
 Microlearning has become an unconditional trend in distance education. Everything is quite simple. There is a huge amount of information we mast adsorb every day especially if we are working in software/hardware engineering or science, but there is little time/desire to learn, and there are so many factors around that prevent us from sitting down for study. In the classical approach teachers, mentors, and HRs have to do everything to drag us into the learning process. For self-studying, we ourselves must spend a huge amount of desire and effort to find time for MOOCs, exercise sites, and reading books to our skills workout.
+
+Microlearning, in that case, can work in small free time like public transport use, waiting in queues, etc. Everything we need is mobile INternet connectivity and a free hand to hold your phone. Information granulated into tiny isolated parts is easier to understand, and much faster to do some short quizzes in a time. 
+
+## Microlearning is not MOOC
+
+o course. It can use embedded video (not the case for mobile networking), but the lesson must include variative materials: instructions, samples, quizzes, and training task which can be checked automatically or via cross-checking by your mates takes the same learning path. 
