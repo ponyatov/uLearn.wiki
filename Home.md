@@ -1,5 +1,5 @@
 # uLearn
-## microlearning service platform
+## [[microlearning]] service platform
 
 github: https://github.com/ponyatov/uLearn
 
